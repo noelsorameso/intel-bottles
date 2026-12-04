@@ -2,10 +2,10 @@
   "luajit": {
     "formula": {
       "name": "luajit",
-      "pkg_version": "2.1.1795119671",
+      "pkg_version": "2.1.1795877850",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/l/luajit.rb",
       "tap_git_path": "Formula/l/luajit.rb",
-      "tap_git_revision": "3c45c3a9d186aa772a41bd4601436318150e5166",
+      "tap_git_revision": "7c883b1b1fecf836ee2dfda1937f440f72ec9455",
       "tap_git_remote": "https://github.com/noelsorameso/homebrew-core",
       "desc": "Just-In-Time Compiler (JIT) for the Lua programming language",
       "license": "MIT",
@@ -15,22 +15,22 @@
       "root_url": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-23T04:24:35Z",
+      "date": "2026-12-04T05:36:20Z",
       "tags": {
         "tahoe": {
-          "filename": "luajit-2.1.1795119671.tahoe.bottle.tar.gz",
-          "local_filename": "luajit--2.1.1795119671.tahoe.bottle.tar.gz",
-          "sha256": "ac23fbae1c123191e4a2baad72b98ad7fa4b08af749399f4b7d1519bdea5dc98",
+          "filename": "luajit-2.1.1795877850.tahoe.bottle.tar.gz",
+          "local_filename": "luajit--2.1.1795877850.tahoe.bottle.tar.gz",
+          "sha256": "3d2801199336ae63b5af1a03db65a73d607645532a272fb79cfc521c28f960d1",
           "tab": {
-            "homebrew_version": "7.0.15",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               "lib/pkgconfig/luajit.pc"
             ],
             "linkage_files": [
-              "lib/libluajit-5.1.2.1.1795119671.dylib"
+              "lib/libluajit-5.1.2.1.1795877850.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1795119671,
+            "source_modified_time": 1795877850,
             "compiler": "clang",
             "runtime_dependencies": [],
             "arch": "x86_64",
@@ -71,7 +71,7 @@
             ]
           },
           "path_exec_files": [
-            "bin/luajit-2.1.1795119671",
+            "bin/luajit-2.1.1795877850",
             "bin/luajit"
           ],
           "all_files": [
@@ -80,14 +80,14 @@
             "INSTALL_RECEIPT.json",
             "README",
             "bin/luajit",
-            "bin/luajit-2.1.1795119671",
+            "bin/luajit-2.1.1795877850",
             "include/luajit-2.1/lauxlib.h",
             "include/luajit-2.1/lua.h",
             "include/luajit-2.1/lua.hpp",
             "include/luajit-2.1/luaconf.h",
             "include/luajit-2.1/luajit.h",
             "include/luajit-2.1/lualib.h",
-            "lib/libluajit-5.1.2.1.1795119671.dylib",
+            "lib/libluajit-5.1.2.1.1795877850.dylib",
             "lib/libluajit-5.1.2.dylib",
             "lib/libluajit-5.1.a",
             "lib/libluajit-5.1.dylib",
@@ -132,7 +132,7 @@
             "share/luajit-2.1/jit/zone.lua",
             "share/man/man1/luajit.1"
           ],
-          "installed_size": 2042105
+          "installed_size": 2042249
         }
       }
     }

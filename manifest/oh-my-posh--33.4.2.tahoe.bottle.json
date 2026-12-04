@@ -2,10 +2,10 @@
   "oh-my-posh": {
     "formula": {
       "name": "oh-my-posh",
-      "pkg_version": "33.4.1",
+      "pkg_version": "33.4.2",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/o/oh-my-posh.rb",
       "tap_git_path": "Formula/o/oh-my-posh.rb",
-      "tap_git_revision": "67852e319ff6bf4ee9e6e307c8f46ed989404a7d",
+      "tap_git_revision": "7c883b1b1fecf836ee2dfda1937f440f72ec9455",
       "tap_git_remote": "https://github.com/noelsorameso/homebrew-core",
       "desc": "Prompt theme engine for any shell",
       "license": "MIT",
@@ -15,18 +15,18 @@
       "root_url": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles",
       "cellar": "any_skip_relocation",
       "rebuild": 0,
-      "date": "2026-11-26T14:16:37Z",
+      "date": "2026-12-04T05:39:00Z",
       "tags": {
         "tahoe": {
-          "filename": "oh-my-posh-33.4.1.tahoe.bottle.tar.gz",
-          "local_filename": "oh-my-posh--33.4.1.tahoe.bottle.tar.gz",
-          "sha256": "45be690ea02f6af2d13b3e529adf0237e7a30576023eb9233365a28110916e3f",
+          "filename": "oh-my-posh-33.4.2.tahoe.bottle.tar.gz",
+          "local_filename": "oh-my-posh--33.4.2.tahoe.bottle.tar.gz",
+          "sha256": "e98eff141a04ee5bd536cab81aa42624b667e165c0c897dd73627fdf62d91be5",
           "tab": {
-            "homebrew_version": "7.0.16",
+            "homebrew_version": "7.0.19",
             "changed_files": [],
             "linkage_files": [],
             "binary_relocation_files": [],
-            "source_modified_time": 1795678583,
+            "source_modified_time": 1796155683,
             "compiler": "clang",
             "runtime_dependencies": [],
             "arch": "x86_64",
@@ -203,7 +203,7 @@
             "themes/ys.omp.json",
             "themes/zash.omp.json"
           ],
-          "installed_size": 15227868
+          "installed_size": 15231964
         }
       }
     }

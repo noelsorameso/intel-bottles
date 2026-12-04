@@ -2,10 +2,10 @@
   "sdl3": {
     "formula": {
       "name": "sdl3",
-      "pkg_version": "3.4.20",
+      "pkg_version": "3.4.22",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/s/sdl3.rb",
       "tap_git_path": "Formula/s/sdl3.rb",
-      "tap_git_revision": "3af99eddbe65e76346e0ea8cf635d487a6957118",
+      "tap_git_revision": "7c883b1b1fecf836ee2dfda1937f440f72ec9455",
       "tap_git_remote": "https://github.com/noelsorameso/homebrew-core",
       "desc": "Low-level access to audio, keyboard, mouse, joystick, and graphics",
       "license": "Zlib",
@@ -15,20 +15,20 @@
       "root_url": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-23T06:48:45Z",
+      "date": "2026-12-04T05:48:22Z",
       "tags": {
         "tahoe": {
-          "filename": "sdl3-3.4.20.tahoe.bottle.tar.gz",
-          "local_filename": "sdl3--3.4.20.tahoe.bottle.tar.gz",
-          "sha256": "48b69f481ff00d4f59d0db543d33e13fa7b49ff55692e6343bc422d35fd8a0b1",
+          "filename": "sdl3-3.4.22.tahoe.bottle.tar.gz",
+          "local_filename": "sdl3--3.4.22.tahoe.bottle.tar.gz",
+          "sha256": "8ebe6c905c0a12784868b343693b471d7fd5f4035608f9db6bd8796b7166d609",
           "tab": {
-            "homebrew_version": "7.0.15",
+            "homebrew_version": "7.0.19",
             "changed_files": [],
             "linkage_files": [
               "lib/libSDL3.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1793726459,
+            "source_modified_time": 1796084817,
             "compiler": "clang",
             "runtime_dependencies": [],
             "arch": "x86_64",
@@ -174,7 +174,7 @@
             "sbom.spdx.json",
             "share/licenses/SDL3/LICENSE.txt"
           ],
-          "installed_size": 6363257
+          "installed_size": 6372505
         }
       }
     }

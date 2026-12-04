@@ -2,10 +2,10 @@
   "shaderc": {
     "formula": {
       "name": "shaderc",
-      "pkg_version": "2026.4",
+      "pkg_version": "2026.5",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/s/shaderc.rb",
       "tap_git_path": "Formula/s/shaderc.rb",
-      "tap_git_revision": "3c45c3a9d186aa772a41bd4601436318150e5166",
+      "tap_git_revision": "7c883b1b1fecf836ee2dfda1937f440f72ec9455",
       "tap_git_remote": "https://github.com/noelsorameso/homebrew-core",
       "desc": "Collection of tools, libraries, and tests for Vulkan shader compilation",
       "license": "Apache-2.0",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-23T04:40:04Z",
+      "date": "2026-12-04T05:53:42Z",
       "tags": {
         "tahoe": {
-          "filename": "shaderc-2026.4.tahoe.bottle.tar.gz",
-          "local_filename": "shaderc--2026.4.tahoe.bottle.tar.gz",
-          "sha256": "b59e08b5fdcf005fbbd81d1490df6d4897eabf568bd6523668478f84c7cff383",
+          "filename": "shaderc-2026.5.tahoe.bottle.tar.gz",
+          "local_filename": "shaderc--2026.5.tahoe.bottle.tar.gz",
+          "sha256": "cc293e4043283f53f38f3c6e49ed664e17fe6893f619556ec48ac5b700eaa13c",
           "tab": {
-            "homebrew_version": "7.0.15",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               "lib/pkgconfig/shaderc.pc",
               "lib/pkgconfig/shaderc_combined.pc",
@@ -32,7 +32,7 @@
               "lib/libshaderc_shared.1.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1789152999,
+            "source_modified_time": 1796272415,
             "compiler": "clang",
             "runtime_dependencies": [],
             "arch": "x86_64",
@@ -98,7 +98,7 @@
             "license-checker.cfg",
             "sbom.spdx.json"
           ],
-          "installed_size": 34529401
+          "installed_size": 32568031
         }
       }
     }
