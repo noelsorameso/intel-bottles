@@ -2,10 +2,10 @@
   "tor": {
     "formula": {
       "name": "tor",
-      "pkg_version": "0.4.9.17",
+      "pkg_version": "0.4.9.18",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/t/tor.rb",
       "tap_git_path": "Formula/t/tor.rb",
-      "tap_git_revision": "3c45c3a9d186aa772a41bd4601436318150e5166",
+      "tap_git_revision": "adf172b9cb114eb530efa149b2aa3b8c79b69335",
       "tap_git_remote": "https://github.com/noelsorameso/homebrew-core",
       "desc": "Anonymizing overlay network for TCP",
       "license": "BSD-2-Clause AND BSD-3-Clause AND MIT AND NCSA",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-11-23T04:39:30Z",
+      "date": "2026-12-04T06:17:58Z",
       "tags": {
         "tahoe": {
-          "filename": "tor-0.4.9.17.tahoe.bottle.tar.gz",
-          "local_filename": "tor--0.4.9.17.tahoe.bottle.tar.gz",
-          "sha256": "dabbd664719798caef238e35868316307fb5bfb8fb36fd056a0d45aa766f0ccc",
+          "filename": "tor-0.4.9.18.tahoe.bottle.tar.gz",
+          "local_filename": "tor--0.4.9.18.tahoe.bottle.tar.gz",
+          "sha256": "7f28730c2a9f6d06a9c3c718fede5c4a36d954c82b1d77c6b88c659f60a7a24e",
           "tab": {
-            "homebrew_version": "7.0.15",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               ".bottle/etc/tor/torrc.sample",
               "ChangeLog",
@@ -39,24 +39,24 @@
             "binary_relocation_files": [
               "bin/tor"
             ],
-            "source_modified_time": 1794590811,
+            "source_modified_time": 1796222286,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "ca-certificates",
-                "version": "2026-11-05",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-11-05",
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.1.0",
+                "version": "4.1.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.1.0",
+                "pkg_version": "4.1.1",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -92,65 +92,65 @@
           "binary_relocation_diagnostics": [
             {
               "path": "bin/tor",
-              "string": "/usr/local/Cellar/tor/0.4.9.17/share/tor/geoip",
-              "offset": 1681342
+              "string": "/usr/local/Cellar/tor/0.4.9.18/share/tor/geoip",
+              "offset": 2053001
             },
             {
               "path": "bin/tor",
-              "string": "/usr/local/Cellar/tor/0.4.9.17/share/tor/geoip6",
-              "offset": 1681401
+              "string": "/usr/local/Cellar/tor/0.4.9.18/share/tor/geoip6",
+              "offset": 2053060
             }
           ],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-libevent-2.2e.1.2e.13.5f.1",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "name": "ca-certificates",
-                "versionInfo": "2026-11-05",
+                "versionInfo": "2026-12-03",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "name": "openssl@4",
-                "versionInfo": "4.1.0",
+                "versionInfo": "4.1.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/openssl%404-4.1.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "e4fcb6159895e749a8577f77eac976727981f036f20ffbfa0a3b0e56298f73b6"
+                    "checksumValue": "b65ba176bdda67125b5fa5af61d06e74ea96cc4eb8b42c61e79a64a4d0f05bfc"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -167,7 +167,7 @@
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "9b245d5d0d7378f544dfba0f1d884982e289a4b7be47ebf190942c4401b26d48"
+                    "checksumValue": "c0f72ac6976cb597e250bab8243a24f6e101743f44da0d3e13051ca664ffbf96"
                   }
                 ],
                 "externalRefs": [
@@ -193,12 +193,12 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-tor"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-tor"
               },
@@ -249,7 +249,7 @@
             "share/tor/geoip",
             "share/tor/geoip6"
           ],
-          "installed_size": 32262596
+          "installed_size": 33858688
         }
       }
     }
