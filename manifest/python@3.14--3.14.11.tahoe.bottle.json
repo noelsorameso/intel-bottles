@@ -2,10 +2,10 @@
   "python@3.14": {
     "formula": {
       "name": "python@3.14",
-      "pkg_version": "3.14.10",
+      "pkg_version": "3.14.11",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/p/python@3.14.rb",
       "tap_git_path": "Formula/p/python@3.14.rb",
-      "tap_git_revision": "3af99eddbe65e76346e0ea8cf635d487a6957118",
+      "tap_git_revision": "b5e4614c1aea848027a184cdd664338caebaa4f0",
       "tap_git_remote": "https://github.com/noelsorameso/homebrew-core",
       "desc": "Interpreted, interactive, object-oriented programming language",
       "license": "Python-2.0",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-11-23T06:21:16Z",
+      "date": "2026-12-09T18:57:12Z",
       "tags": {
         "tahoe": {
-          "filename": "python%403.14-3.14.10.tahoe.bottle.tar.gz",
-          "local_filename": "python@3.14--3.14.10.tahoe.bottle.tar.gz",
-          "sha256": "1ebf4773c1c50bca5198acc1167b08105fc505ef4175c64547828110bb53fc92",
+          "filename": "python%403.14-3.14.11.tahoe.bottle.tar.gz",
+          "local_filename": "python@3.14--3.14.11.tahoe.bottle.tar.gz",
+          "sha256": "f0c251300d74bdfd7c0bd8ccf84bca6e11a784f5290e2bcafa4aae71855ed4a0",
           "tab": {
-            "homebrew_version": "7.0.15",
+            "homebrew_version": "7.0.20",
             "changed_files": [
               "Frameworks/Python.framework/Versions/3.14/bin/idle3.14",
               "Frameworks/Python.framework/Versions/3.14/bin/pip3",
@@ -54,15 +54,15 @@
             "binary_relocation_files": [
               "Frameworks/Python.framework/Versions/3.14/Python"
             ],
-            "source_modified_time": 1792948320,
+            "source_modified_time": 1796732655,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "ca-certificates",
-                "version": "2026-11-05",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-11-05",
+                "pkg_version": "2026-12-03",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -70,15 +70,17 @@
                 "full_name": "mpdecimal",
                 "version": "4.0.1",
                 "revision": 0,
+                "bottle_rebuild": 0,
                 "pkg_version": "4.0.1",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.1.0",
+                "version": "4.1.1",
                 "revision": 0,
-                "pkg_version": "4.1.0",
+                "bottle_rebuild": 0,
+                "pkg_version": "4.1.1",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -86,24 +88,26 @@
                 "full_name": "readline",
                 "version": "8.3.6",
                 "revision": 0,
+                "bottle_rebuild": 0,
                 "pkg_version": "8.3.6",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "sqlite",
-                "version": "3.54.1",
+                "version": "3.55.0",
                 "revision": 0,
-                "pkg_version": "3.54.1",
+                "bottle_rebuild": 0,
+                "pkg_version": "3.55.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -118,10 +122,10 @@
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -129,6 +133,7 @@
                 "full_name": "gettext",
                 "version": "1.0",
                 "revision": 0,
+                "bottle_rebuild": 0,
                 "pkg_version": "1.0",
                 "declared_directly": false,
                 "compatibility_version": 1
@@ -147,61 +152,158 @@
           "binary_relocation_diagnostics": [
             {
               "path": "Frameworks/Python.framework/Versions/3.14/Python",
-              "string": "/usr/local/Cellar/python@3.14/3.14.10/Frameworks/Python.framework/Versions/3.14",
-              "offset": 4092437
+              "string": "/usr/local/Cellar/python@3.14/3.14.11/Frameworks/Python.framework/Versions/3.14",
+              "offset": 4107119
             }
           ],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+              "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+              "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
+              "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
               "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+              "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "name": "ca-certificates",
-                "versionInfo": "2026-11-05",
+                "versionInfo": "2026-12-03",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-                "name": "xz",
-                "versionInfo": "5.8.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
+                "name": "mpdecimal",
+                "versionInfo": "4.0.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "licenseConcluded": "BSD-2-Clause",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/mpdecimal-4.0.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "1429217ebdb0c8ec987a7f783a4e7b90bebd8873ef1b77f5660bd27d607b999f"
+                    "checksumValue": "97463644dddb5da8f90b01a45bee8da0eda8721c0382aa3846d399efcaac10f6"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/mpdecimal@4.0.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+                "name": "openssl@4",
+                "versionInfo": "4.1.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/openssl%404-4.1.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "b65ba176bdda67125b5fa5af61d06e74ea96cc4eb8b42c61e79a64a4d0f05bfc"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
+                "name": "readline",
+                "versionInfo": "8.3.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-3.0-or-later",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/readline-8.3.6.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "8e8f52fd9b2dca80c92a3c7636079bc29368656a08ae928ad933835279aa637c"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/readline@8.3.6",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
+                "name": "sqlite",
+                "versionInfo": "3.55.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "blessing",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/sqlite-3.55.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "72c7d2fb27d12a7479743a5e3a9b3c551cd8b090035a383c54f3a52a66395183"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/sqlite@3.55.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+                "name": "xz",
+                "versionInfo": "5.8.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "0BSD AND GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "f0872fdd7dd63012d3ce6b97c8a78cc38dfed6bb119d10108400cf8df8e0902d"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
                     "referenceType": "purl"
                   }
                 ]
@@ -230,24 +332,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "7a3fba5ced95bd138a3f7b5f1848302ebb74e220c7a3ae184a00f232d1ba08ad"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+                "name": "gettext",
+                "versionInfo": "1.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-3.0-or-later AND LGPL-2.1-or-later",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/gettext-1.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "15a140f63560b5f3b17f89011d1e568c1ce9d7d177792901e4be86e94b9d4a3a"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/gettext@1.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -267,12 +392,32 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-python.40.3.2e.14"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-python.40.3.2e.14"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-python.40.3.2e.14"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-python.40.3.2e.14"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-python.40.3.2e.14"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-python.40.3.2e.14"
               },
@@ -282,7 +427,12 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-python.40.3.2e.14"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-python.40.3.2e.14"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-python.40.3.2e.14"
               },
@@ -934,7 +1084,7 @@
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/encodings/zlib_codec.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/ensurepip/__init__.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/ensurepip/__main__.py",
-            "Frameworks/Python.framework/Versions/3.14/lib/python3.14/ensurepip/_bundled/pip-26.2.2-py3-none-any.whl",
+            "Frameworks/Python.framework/Versions/3.14/lib/python3.14/ensurepip/_bundled/pip-26.3-py3-none-any.whl",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/ensurepip/_uninstall.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/enum.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/filecmp.py",
@@ -1642,6 +1792,7 @@
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/libregrtest/save_env.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/libregrtest/setup.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/libregrtest/single.py",
+            "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/libregrtest/skipped.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/libregrtest/testresult.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/libregrtest/tsan.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/libregrtest/utils.py",
@@ -2159,6 +2310,7 @@
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/test_free_threading/test_monitoring.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/test_free_threading/test_os.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/test_free_threading/test_pickle.py",
+            "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/test_free_threading/test_qsbr.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/test_free_threading/test_races.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/test_free_threading/test_re.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/test_free_threading/test_resource.py",
@@ -2935,7 +3087,7 @@
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/typinganndata/partialexecution/__init__.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/typinganndata/partialexecution/a.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/typinganndata/partialexecution/b.py",
-            "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/wheeldata/setuptools-79.0.1-py3-none-any.whl",
+            "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/wheeldata/setuptools-84.2.1-py3-none-any.whl",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/win_console_handler.py",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/xmltestdata/c14n-20/README",
             "Frameworks/Python.framework/Versions/3.14/lib/python3.14/test/xmltestdata/c14n-20/c14nComment.xml",
@@ -3610,7 +3762,14 @@
             "lib/python3.14/site-packages/pip/_internal/distributions/installed.py",
             "lib/python3.14/site-packages/pip/_internal/distributions/sdist.py",
             "lib/python3.14/site-packages/pip/_internal/distributions/wheel.py",
-            "lib/python3.14/site-packages/pip/_internal/exceptions.py",
+            "lib/python3.14/site-packages/pip/_internal/exceptions/__init__.py",
+            "lib/python3.14/site-packages/pip/_internal/exceptions/_base.py",
+            "lib/python3.14/site-packages/pip/_internal/exceptions/build.py",
+            "lib/python3.14/site-packages/pip/_internal/exceptions/hashes.py",
+            "lib/python3.14/site-packages/pip/_internal/exceptions/network.py",
+            "lib/python3.14/site-packages/pip/_internal/exceptions/pyproject.py",
+            "lib/python3.14/site-packages/pip/_internal/exceptions/uninstall.py",
+            "lib/python3.14/site-packages/pip/_internal/exceptions/wheel.py",
             "lib/python3.14/site-packages/pip/_internal/index/__init__.py",
             "lib/python3.14/site-packages/pip/_internal/index/collector.py",
             "lib/python3.14/site-packages/pip/_internal/index/package_finder.py",
@@ -3623,6 +3782,7 @@
             "lib/python3.14/site-packages/pip/_internal/metadata/__init__.py",
             "lib/python3.14/site-packages/pip/_internal/metadata/_json.py",
             "lib/python3.14/site-packages/pip/_internal/metadata/base.py",
+            "lib/python3.14/site-packages/pip/_internal/metadata/direct_references.py",
             "lib/python3.14/site-packages/pip/_internal/metadata/importlib/__init__.py",
             "lib/python3.14/site-packages/pip/_internal/metadata/importlib/_compat.py",
             "lib/python3.14/site-packages/pip/_internal/metadata/importlib/_dists.py",
@@ -3784,6 +3944,7 @@
             "lib/python3.14/site-packages/pip/_vendor/packaging/_manylinux.py",
             "lib/python3.14/site-packages/pip/_vendor/packaging/_musllinux.py",
             "lib/python3.14/site-packages/pip/_vendor/packaging/_parser.py",
+            "lib/python3.14/site-packages/pip/_vendor/packaging/_ranges.py",
             "lib/python3.14/site-packages/pip/_vendor/packaging/_structures.py",
             "lib/python3.14/site-packages/pip/_vendor/packaging/_tokenizer.py",
             "lib/python3.14/site-packages/pip/_vendor/packaging/dependency_groups.py",
@@ -3795,6 +3956,7 @@
             "lib/python3.14/site-packages/pip/_vendor/packaging/metadata.py",
             "lib/python3.14/site-packages/pip/_vendor/packaging/py.typed",
             "lib/python3.14/site-packages/pip/_vendor/packaging/pylock.py",
+            "lib/python3.14/site-packages/pip/_vendor/packaging/ranges.py",
             "lib/python3.14/site-packages/pip/_vendor/packaging/requirements.py",
             "lib/python3.14/site-packages/pip/_vendor/packaging/specifiers.py",
             "lib/python3.14/site-packages/pip/_vendor/packaging/tags.py",
@@ -3808,8 +3970,11 @@
             "lib/python3.14/site-packages/pip/_vendor/platformdirs/_xdg.py",
             "lib/python3.14/site-packages/pip/_vendor/platformdirs/android.py",
             "lib/python3.14/site-packages/pip/_vendor/platformdirs/api.py",
+            "lib/python3.14/site-packages/pip/_vendor/platformdirs/ios.py",
             "lib/python3.14/site-packages/pip/_vendor/platformdirs/macos.py",
             "lib/python3.14/site-packages/pip/_vendor/platformdirs/py.typed",
+            "lib/python3.14/site-packages/pip/_vendor/platformdirs/pytest_plugin.py",
+            "lib/python3.14/site-packages/pip/_vendor/platformdirs/testing.py",
             "lib/python3.14/site-packages/pip/_vendor/platformdirs/unix.py",
             "lib/python3.14/site-packages/pip/_vendor/platformdirs/version.py",
             "lib/python3.14/site-packages/pip/_vendor/platformdirs/windows.py",
@@ -3878,7 +4043,6 @@
             "lib/python3.14/site-packages/pip/_vendor/rich/LICENSE",
             "lib/python3.14/site-packages/pip/_vendor/rich/__init__.py",
             "lib/python3.14/site-packages/pip/_vendor/rich/__main__.py",
-            "lib/python3.14/site-packages/pip/_vendor/rich/_cell_widths.py",
             "lib/python3.14/site-packages/pip/_vendor/rich/_emoji_codes.py",
             "lib/python3.14/site-packages/pip/_vendor/rich/_emoji_replace.py",
             "lib/python3.14/site-packages/pip/_vendor/rich/_export_format.py",
@@ -3894,6 +4058,29 @@
             "lib/python3.14/site-packages/pip/_vendor/rich/_spinners.py",
             "lib/python3.14/site-packages/pip/_vendor/rich/_stack.py",
             "lib/python3.14/site-packages/pip/_vendor/rich/_timer.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/__init__.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/_versions.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode10-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode11-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode12-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode12-1-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode13-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode14-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode15-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode15-1-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode16-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode17-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode4-1-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode5-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode5-1-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode5-2-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode6-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode6-1-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode6-2-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode6-3-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode7-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode8-0-0.py",
+            "lib/python3.14/site-packages/pip/_vendor/rich/_unicode_data/unicode9-0-0.py",
             "lib/python3.14/site-packages/pip/_vendor/rich/_win32_console.py",
             "lib/python3.14/site-packages/pip/_vendor/rich/_windows.py",
             "lib/python3.14/site-packages/pip/_vendor/rich/_windows_renderer.py",
@@ -4013,33 +4200,33 @@
             "lib/python3.14/site-packages/pip/_vendor/urllib3/util/wait.py",
             "lib/python3.14/site-packages/pip/_vendor/vendor.txt",
             "lib/python3.14/site-packages/pip/py.typed",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/INSTALLER",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/METADATA",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/REQUESTED",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/WHEEL",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/entry_points.txt",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/AUTHORS.txt",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/LICENSE.txt",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/certifi/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distro/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/msgpack/COPYING",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.BSD",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pkg_resources/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/platformdirs/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pygments/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pyproject_hooks/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/requests/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/resolvelib/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/rich/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli_w/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/truststore/LICENSE",
-            "lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/INSTALLER",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/METADATA",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/REQUESTED",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/WHEEL",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/entry_points.txt",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/AUTHORS.txt",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/LICENSE.txt",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/certifi/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/distro/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/msgpack/COPYING",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/packaging/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.BSD",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/pkg_resources/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/platformdirs/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/pygments/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/pyproject_hooks/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/requests/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/resolvelib/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/rich/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/tomli/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/tomli_w/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/truststore/LICENSE",
+            "lib/python3.14/site-packages/pip-26.3.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt",
             "lib/python3.14/site-packages/wheel/__init__.py",
             "lib/python3.14/site-packages/wheel/__main__.py",
             "lib/python3.14/site-packages/wheel/_bdist_wheel.py",
@@ -4077,7 +4264,7 @@
             "sbom.spdx.json",
             "share/man/man1/python3.14.1"
           ],
-          "installed_size": 72483097
+          "installed_size": 73077828
         }
       }
     }
