@@ -2,10 +2,10 @@
   "spek": {
     "formula": {
       "name": "spek",
-      "pkg_version": "0.8.5_9",
+      "pkg_version": "0.8.5_10",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/s/spek.rb",
       "tap_git_path": "Formula/s/spek.rb",
-      "tap_git_revision": "3af99eddbe65e76346e0ea8cf635d487a6957118",
+      "tap_git_revision": "a1a019291796979b37d8fb4daabf20d0cfb42abc",
       "tap_git_remote": "https://github.com/noelsorameso/homebrew-core",
       "desc": "Acoustic spectrum analyser",
       "license": "GPL-3.0-or-later",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-23T07:14:10Z",
+      "date": "2026-12-13T20:44:01Z",
       "tags": {
         "tahoe": {
-          "filename": "spek-0.8.5_9.tahoe.bottle.tar.gz",
-          "local_filename": "spek--0.8.5_9.tahoe.bottle.tar.gz",
-          "sha256": "6c1b2c60b3708e5576835c140b046765b248208b99a55f643414439383548c29",
+          "filename": "spek-0.8.5_10.tahoe.bottle.tar.gz",
+          "local_filename": "spek--0.8.5_10.tahoe.bottle.tar.gz",
+          "sha256": "09e68aef060e122ad88e1a28c9539e7e099bed2cf191e74a78ec2024fd019134",
           "tab": {
-            "homebrew_version": "7.0.15",
+            "homebrew_version": "7.0.21",
             "changed_files": [],
             "linkage_files": [
               "bin/spek"
@@ -42,18 +42,19 @@
               },
               {
                 "full_name": "mpg123",
-                "version": "1.33.7",
+                "version": "1.34.1",
                 "revision": 0,
-                "pkg_version": "1.33.7",
+                "bottle_rebuild": 0,
+                "pkg_version": "1.34.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "lame",
-                "version": "4.0",
+                "version": "4.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.0",
+                "pkg_version": "4.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -61,6 +62,7 @@
                 "full_name": "libvmaf",
                 "version": "3.2.1",
                 "revision": 0,
+                "bottle_rebuild": 0,
                 "pkg_version": "3.2.1",
                 "declared_directly": false,
                 "compatibility_version": 1
@@ -69,24 +71,26 @@
                 "full_name": "libvpx",
                 "version": "1.17.0",
                 "revision": 0,
+                "bottle_rebuild": 0,
                 "pkg_version": "1.17.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-11-05",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-11-05",
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.1.0",
+                "version": "4.1.1",
                 "revision": 0,
-                "pkg_version": "4.1.0",
+                "bottle_rebuild": 0,
+                "pkg_version": "4.1.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -101,17 +105,19 @@
               },
               {
                 "full_name": "sdl3",
-                "version": "3.4.20",
+                "version": "3.4.22",
                 "revision": 0,
-                "pkg_version": "3.4.20",
+                "bottle_rebuild": 0,
+                "pkg_version": "3.4.22",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "sdl2-compat",
-                "version": "2.32.74",
+                "version": "2.32.76",
                 "revision": 0,
-                "pkg_version": "2.32.74",
+                "bottle_rebuild": 0,
+                "pkg_version": "2.32.76",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -119,6 +125,7 @@
                 "full_name": "svt-av1",
                 "version": "4.3.0",
                 "revision": 0,
+                "bottle_rebuild": 0,
                 "pkg_version": "4.3.0",
                 "declared_directly": false,
                 "compatibility_version": 1
@@ -136,24 +143,26 @@
                 "full_name": "x265",
                 "version": "4.3",
                 "revision": 0,
+                "bottle_rebuild": 0,
                 "pkg_version": "4.3",
                 "declared_directly": false,
                 "compatibility_version": 2
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "ffmpeg",
-                "version": "9.0.2",
-                "revision": 1,
-                "pkg_version": "9.0.2_1",
+                "version": "9.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "9.1",
                 "declared_directly": true,
                 "compatibility_version": 3
               },
@@ -204,10 +213,10 @@
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -231,18 +240,18 @@
               },
               {
                 "full_name": "wxwidgets",
-                "version": "3.3.4",
+                "version": "3.4.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.3.4",
+                "pkg_version": "3.4.0",
                 "declared_directly": true,
-                "compatibility_version": 3
+                "compatibility_version": 4
               }
             ],
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -253,17 +262,27 @@
           "sbom": {
             "documentDescribes": [
               "SPDXRef-Package-SPDXRef-dav1d-1.2e.5.2e.5",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+              "SPDXRef-Package-SPDXRef-mpg123-1.2e.34.2e.1",
+              "SPDXRef-Package-SPDXRef-lame-4.2e.1",
+              "SPDXRef-Package-SPDXRef-libvmaf-3.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-libvpx-1.2e.17.2e.0",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+              "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
+              "SPDXRef-Package-SPDXRef-sdl2-compat-2.2e.32.2e.76",
+              "SPDXRef-Package-SPDXRef-svt-av1-4.2e.3.2e.0",
+              "SPDXRef-Package-SPDXRef-x265-4.2e.3",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+              "SPDXRef-Package-SPDXRef-ffmpeg-9.2e.1",
               "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
               "SPDXRef-Package-SPDXRef-giflib-6.2e.1.2e.3",
               "SPDXRef-Package-SPDXRef-webp-1.2e.6.2e.0",
               "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Package-SPDXRef-libtiff-4.2e.7.2e.2",
               "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
-              "SPDXRef-Package-SPDXRef-wxwidgets-3.2e.3.2e.4",
+              "SPDXRef-Package-SPDXRef-wxwidgets-3.2e.4.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -291,47 +310,277 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-                "name": "ca-certificates",
-                "versionInfo": "2026-11-05",
+                "SPDXID": "SPDXRef-Package-SPDXRef-mpg123-1.2e.34.2e.1",
+                "name": "mpg123",
+                "versionInfo": "1.34.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
+                "licenseConcluded": "LGPL-2.1-only",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/mpg123-1.34.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
+                    "checksumValue": "3a0efb8de6c8a74ef15c47c00541f17902203e8d8aed7158d055280400f6f274"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
+                    "referenceLocator": "pkg:brew/mpg123@1.34.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-                "name": "xz",
-                "versionInfo": "5.8.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lame-4.2e.1",
+                "name": "lame",
+                "versionInfo": "4.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "licenseConcluded": "LGPL-2.0-or-later",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/lame-4.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "1429217ebdb0c8ec987a7f783a4e7b90bebd8873ef1b77f5660bd27d607b999f"
+                    "checksumValue": "46245a45ce0a0b6ee29beca7ee7752dec308d07e6cc3830e8a69526541565d41"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/lame@4.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libvmaf-3.2e.2.2e.1",
+                "name": "libvmaf",
+                "versionInfo": "3.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-2-Clause-Patent",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/libvmaf-3.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "4efc2031b5d0773b2b739c225b5b12fbf47ef3fdb31b790bcb9670520e262242"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libvmaf@3.2.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libvpx-1.2e.17.2e.0",
+                "name": "libvpx",
+                "versionInfo": "1.17.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/libvpx-1.17.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "c799a39fa5b9eb6a0fe5138323aeba08684d6f9dc24e1ed7b8df5e2fea701a3f"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libvpx@1.17.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+                "name": "ca-certificates",
+                "versionInfo": "2026-12-03",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MPL-2.0",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+                "name": "openssl@4",
+                "versionInfo": "4.1.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/openssl%404-4.1.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "b65ba176bdda67125b5fa5af61d06e74ea96cc4eb8b42c61e79a64a4d0f05bfc"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
+                "name": "sdl3",
+                "versionInfo": "3.4.22",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Zlib",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/sdl3-3.4.22.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "8ebe6c905c0a12784868b343693b471d7fd5f4035608f9db6bd8796b7166d609"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/sdl3@3.4.22",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-sdl2-compat-2.2e.32.2e.76",
+                "name": "sdl2-compat",
+                "versionInfo": "2.32.76",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Zlib",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/sdl2-compat-2.32.76.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "ed1792f52c7b1d82f85f4133de9b273febfea19da247423c6d953ec855ea0bf9"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/sdl2-compat@2.32.76",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-svt-av1-4.2e.3.2e.0",
+                "name": "svt-av1",
+                "versionInfo": "4.3.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/svt-av1-4.3.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "42a5b773e5d111ae7fba46458cad7d73b482ab8ab85c011fe5c9cea9a7c9aa5f"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/svt-av1@4.3.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-x265-4.2e.3",
+                "name": "x265",
+                "versionInfo": "4.3",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/x265-4.3.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "3493f64599c35341cdf2b83a9bb21281a951d62379341fb4f6a85b4bc91e4019"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/x265@4.3",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+                "name": "xz",
+                "versionInfo": "5.8.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "0BSD AND GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "f0872fdd7dd63012d3ce6b97c8a78cc38dfed6bb119d10108400cf8df8e0902d"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-ffmpeg-9.2e.1",
+                "name": "ffmpeg",
+                "versionInfo": "9.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-3.0-or-later",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/ffmpeg-9.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "0dfac36f052892437f4a4d3c653e880c380f0e57f3e4f6d2894a6cfb8156b3c8"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/ffmpeg@9.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -452,24 +701,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "7a3fba5ced95bd138a3f7b5f1848302ebb74e220c7a3ae184a00f232d1ba08ad"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -521,24 +770,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-wxwidgets-3.2e.3.2e.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-wxwidgets-3.2e.4.2e.0",
                 "name": "wxwidgets",
-                "versionInfo": "3.3.4",
+                "versionInfo": "3.4.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.0-or-later WITH WxWindows-exception-3.1",
-                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/wxwidgets-3.3.4.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles/wxwidgets-3.4.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "6ec76f9c11a3b0b65ef1fc20815a8dd033284be7efdc0d3c7bdd5254984f50b2"
+                    "checksumValue": "bdc954638f6b5d6bfc7d26d26a4fec825b27fea9722c6316122cec23cccd9066"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/wxwidgets@3.3.4",
+                    "referenceLocator": "pkg:brew/wxwidgets@3.4.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -563,12 +812,62 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-spek"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-mpg123-1.2e.34.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-spek"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lame-4.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libvmaf-3.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libvpx-1.2e.17.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-sdl2-compat-2.2e.32.2e.76",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-svt-av1-4.2e.3.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-x265-4.2e.3",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-spek"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ffmpeg-9.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-spek"
               },
@@ -598,7 +897,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-spek"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-spek"
               },
@@ -613,7 +912,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-spek"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-wxwidgets-3.2e.3.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-wxwidgets-3.2e.4.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-spek"
               },
@@ -676,7 +975,7 @@
             "share/locale/zh_TW/LC_MESSAGES/spek.mo",
             "share/man/man1/spek.1"
           ],
-          "installed_size": 394237
+          "installed_size": 394209
         }
       }
     }
