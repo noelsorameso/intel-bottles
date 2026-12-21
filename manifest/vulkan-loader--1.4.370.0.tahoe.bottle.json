@@ -2,10 +2,10 @@
   "vulkan-loader": {
     "formula": {
       "name": "vulkan-loader",
-      "pkg_version": "1.4.363.0",
+      "pkg_version": "1.4.370.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/v/vulkan-loader.rb",
       "tap_git_path": "Formula/v/vulkan-loader.rb",
-      "tap_git_revision": "3c45c3a9d186aa772a41bd4601436318150e5166",
+      "tap_git_revision": "5a8a6b746f7ff1694f66ee377c67d37d078acca0",
       "tap_git_remote": "https://github.com/noelsorameso/homebrew-core",
       "desc": "Vulkan ICD Loader",
       "license": "Apache-2.0",
@@ -15,31 +15,31 @@
       "root_url": "https://github.com/noelsorameso/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-23T05:05:12Z",
+      "date": "2026-12-21T12:36:55Z",
       "tags": {
         "tahoe": {
-          "filename": "vulkan-loader-1.4.363.0.tahoe.bottle.tar.gz",
-          "local_filename": "vulkan-loader--1.4.363.0.tahoe.bottle.tar.gz",
-          "sha256": "75d1b984e9d1dbfa8d48accbec25e54c3ee03db30c450c993fc88ed5495d6d99",
+          "filename": "vulkan-loader-1.4.370.0.tahoe.bottle.tar.gz",
+          "local_filename": "vulkan-loader--1.4.370.0.tahoe.bottle.tar.gz",
+          "sha256": "e765080f7e1bc006bf8de29a9e3340a2508189e76c4af454374971ac8d894cd0",
           "tab": {
-            "homebrew_version": "7.0.15",
+            "homebrew_version": "7.0.21",
             "changed_files": [
               "lib/pkgconfig/vulkan.pc"
             ],
             "linkage_files": [
-              "lib/libvulkan.1.4.363.dylib",
+              "lib/libvulkan.1.4.370.dylib",
               "loader/vulkan.framework/Versions/A/vulkan"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1789748904,
+            "source_modified_time": 1796401965,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "vulkan-headers",
-                "version": "1.4.363.0",
+                "version": "1.4.370.0",
                 "revision": 0,
-                "bottle_rebuild": 1,
-                "pkg_version": "1.4.363.0",
+                "bottle_rebuild": 0,
+                "pkg_version": "1.4.370.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -47,7 +47,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -57,29 +57,29 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-vulkan-headers-1.2e.4.2e.363.2e.0",
+              "SPDXRef-Package-SPDXRef-vulkan-headers-1.2e.4.2e.370.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-vulkan-headers-1.2e.4.2e.363.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-vulkan-headers-1.2e.4.2e.370.2e.0",
                 "name": "vulkan-headers",
-                "versionInfo": "1.4.363.0",
+                "versionInfo": "1.4.370.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/vulkan-headers/blobs/sha256:64cb4ed61848cac6cbe070562d383f6d50a402524dee42f2a19ec0546736fe10",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/vulkan-headers/blobs/sha256:d8a051e013b3801dbe4dc861b3a701bbd602e922f154350aced59d094f106559",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "64cb4ed61848cac6cbe070562d383f6d50a402524dee42f2a19ec0546736fe10"
+                    "checksumValue": "d8a051e013b3801dbe4dc861b3a701bbd602e922f154350aced59d094f106559"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/vulkan-headers@1.4.363.0",
+                    "referenceLocator": "pkg:brew/vulkan-headers@1.4.370.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -99,7 +99,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-vulkan-headers-1.2e.4.2e.363.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-vulkan-headers-1.2e.4.2e.370.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-vulkan-loader"
               },
@@ -119,7 +119,7 @@
             "lib/cmake/VulkanLoader/VulkanLoaderConfig-release.cmake",
             "lib/cmake/VulkanLoader/VulkanLoaderConfig.cmake",
             "lib/cmake/VulkanLoader/VulkanLoaderConfigVersion.cmake",
-            "lib/libvulkan.1.4.363.dylib",
+            "lib/libvulkan.1.4.370.dylib",
             "lib/libvulkan.1.dylib",
             "lib/libvulkan.dylib",
             "lib/pkgconfig/vulkan.pc",
@@ -128,7 +128,7 @@
             "loader/vulkan.framework/vulkan",
             "sbom.spdx.json"
           ],
-          "installed_size": 1312493
+          "installed_size": 1167309
         }
       }
     }
